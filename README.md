@@ -38,7 +38,7 @@ Control your non-touchscreen car's Android AI Box directly from your smartphone 
 
 ## Google Play (Closed Beta)
 
-1. Join the Google Testers Group: https://groups.google.com/g/carbox-link-testers
+1. Join the Google Testers Group: https://groups.google.com/g/symbiolabs-testers
 2. Opt in & install **CarBox Remote** (Free): https://play.google.com/apps/testing/com.symbiolabs.carboxremote
 3. Optional **CarBox Remote Pro** unlocker: https://play.google.com/apps/testing/com.symbiolabs.carboxremote.pro
 
