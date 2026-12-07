@@ -1,0 +1,30 @@
+{
+  "revoked": [],
+  "update": {
+    "versionCode": 29,
+    "versionName": "2.0.9",
+    "apkUrl": "",
+    "notes": "v2.0.9: Rebranded to CarBox Remote by Symbio Labs on Google Play with CarPlay Dark Glass setup UI"
+  },
+  "ad": {
+    "title": "Support CarBox Remote Pro",
+    "titleVi": "Ủng hộ CarBox Remote Pro",
+    "subtitle": "100% Free & Offline • Zero Tracking • Optional lifetime Pro unlocker on Google Play removes this reminder forever",
+    "subtitleVi": "100% Miễn phí & Offline • Không theo dõi • Nâng cấp Pro trên Google Play để tắt vĩnh viễn bảng nhắc này",
+    "imageUrl": "",
+    "linkUrl": "https://play.google.com/store/apps/details?id=com.symbiolabs.carboxremote.pro",
+    "linkUrlVi": "https://play.google.com/store/apps/details?id=com.symbiolabs.carboxremote.pro",
+    "ctaText": "👑 Get CarBox Remote Pro →",
+    "ctaTextVi": "👑 Mở khóa CarBox Remote Pro →"
+  },
+  "support": {
+    "messenger": "https://m.me/61596766269149",
+    "facebook": "https://www.facebook.com/profile.php?id=61596766269149",
+    "telegram": "https://t.me/CarBoxLinkBot"
+  },
+  "payment": {
+    "priceVi": "99.000đ trọn đời",
+    "kofi": "https://ko-fi.com/carboxlink",
+    "verifyUrl": ""
+  }
+}
