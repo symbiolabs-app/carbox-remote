@@ -4,7 +4,7 @@
     "versionCode": 30,
     "versionName": "2.0.10",
     "apkUrl": "",
-    "notes": "v2.0.9: Rebranded to CarBox Remote by Symbio Labs on Google Play with CarPlay Dark Glass setup UI"
+    "notes": "v2.0.10: Rebranded to CarBox Remote by Symbio Labs on Google Play with CarPlay Dark Glass setup UI and Play Pro detection fix"
   },
   "ad": {
     "title": "Support CarBox Remote Pro",
@@ -24,7 +24,7 @@
   },
   "payment": {
     "priceVi": "99.000đ trọn đời",
-    "kofi": "https://ko-fi.com/carboxlink",
+    "kofi": "",
     "verifyUrl": ""
   }
 }
