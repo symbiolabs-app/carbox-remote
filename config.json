@@ -1,10 +1,10 @@
 {
   "revoked": [],
   "update": {
-    "versionCode": 31,
-    "versionName": "2.0.11",
+    "versionCode": 32,
+    "versionName": "2.0.12",
     "apkUrl": "",
-    "notes": "v2.0.11: Added direct Google Play Pro button on Box setup screen & Phone Web UI, updated support bot link, and improved large-screen display compatibility"
+    "notes": "v2.0.12: Smoother web remote experience, direct Google Play Pro button on Box & Phone UI, and improved large-screen display compatibility"
   },
   "ad": {
     "title": "Support CarBox Remote Pro",
