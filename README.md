@@ -49,5 +49,5 @@ Control your non-touchscreen car's Android AI Box directly from your smartphone 
 - **Privacy Policy (100% Offline, Zero Tracking):** https://symbiolabs-app.github.io/carbox-remote/privacy.html
 - **Facebook Page:** https://www.facebook.com/profile.php?id=61596766269149
 - **Messenger:** https://m.me/61596766269149
-- **Telegram Support Bot:** https://t.me/CarBoxLinkBot
+- **Telegram Support Bot:** https://t.me/CarBoxRemoteBot
 - **Telegram Community:** https://t.me/CarBoxLinkGroup
