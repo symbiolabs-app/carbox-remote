@@ -17,5 +17,5 @@
 ## 3. Contact
 For support or questions, contact us at:
 - Facebook Page: https://www.facebook.com/profile.php?id=61596766269149
-- Telegram Support: https://t.me/CarBoxLinkBot
+- Telegram Support: https://t.me/CarBoxRemoteBot
 - GitHub: https://github.com/symbiolabs-app/carbox-remote
