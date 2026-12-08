@@ -1,8 +1,8 @@
 {
   "revoked": [],
   "update": {
-    "versionCode": 29,
-    "versionName": "2.0.9",
+    "versionCode": 30,
+    "versionName": "2.0.10",
     "apkUrl": "",
     "notes": "v2.0.9: Rebranded to CarBox Remote by Symbio Labs on Google Play with CarPlay Dark Glass setup UI"
   },
@@ -20,7 +20,7 @@
   "support": {
     "messenger": "https://m.me/61596766269149",
     "facebook": "https://www.facebook.com/profile.php?id=61596766269149",
-    "telegram": "https://t.me/CarBoxLinkBot"
+    "telegram": "https://t.me/CarBoxRemoteBot"
   },
   "payment": {
     "priceVi": "99.000đ trọn đời",
