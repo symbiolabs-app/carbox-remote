@@ -1,10 +1,10 @@
 {
   "revoked": [],
   "update": {
-    "versionCode": 30,
-    "versionName": "2.0.10",
+    "versionCode": 31,
+    "versionName": "2.0.11",
     "apkUrl": "",
-    "notes": "v2.0.10: Rebranded to CarBox Remote by Symbio Labs on Google Play with CarPlay Dark Glass setup UI and Play Pro detection fix"
+    "notes": "v2.0.11: Added direct Google Play Pro button on Box setup screen & Phone Web UI, updated support bot link, and improved large-screen display compatibility"
   },
   "ad": {
     "title": "Support CarBox Remote Pro",
