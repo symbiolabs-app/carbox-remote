@@ -1,10 +1,10 @@
 {
   "revoked": [],
   "update": {
-    "versionCode": 33,
-    "versionName": "2.0.13",
+    "versionCode": 34,
+    "versionName": "2.0.14",
     "apkUrl": "",
-    "notes": "v2.0.13: Added auto-responsive vertical layout for portrait car displays & phones, plus direct Google Play Pro upgrade buttons"
+    "notes": "v2.0.14: Full rotary knob / Commander Knob focus optimization for non-touchscreen cars (Mazda, BMW, Lexus), auto-responsive portrait layout, and direct Google Play Pro buttons"
   },
   "ad": {
     "title": "Support CarBox Remote Pro",
