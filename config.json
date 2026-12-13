@@ -1,10 +1,10 @@
-{
+﻿{
   "revoked": [],
   "update": {
-    "versionCode": 37,
-    "versionName": "2.0.17",
+    "versionCode": 40,
+    "versionName": "2.0.20",
     "apkUrl": "",
-    "notes": "v2.0.17: Apple CarPlay Liquid Glass UI, concise non-repetitive copy, 2-step visual Welcome guide, 3-step QR & 1-Tap Home Screen shortcut guide, rotary knob focus, and portrait layout"
+    "notes": "v2.0.20: Apple CarPlay Dark Glass UI, dedicated landscape & portrait layouts, concise copy, visual onboarding, QR & 1-Tap Home Screen shortcut guide, and stability improvements"
   },
   "ad": {
     "title": "Support CarBox Remote Pro",
