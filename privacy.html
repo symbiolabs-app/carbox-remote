@@ -32,7 +32,7 @@
 </head>
 <body>
   <h1>Privacy Policy — CarBox Remote</h1>
-  <p class="meta">Last updated: December 7, 2026</p>
+  <p class="meta">Last updated: December 19, 2026</p>
   <p>
     <strong>CarBox Remote</strong> (<code>com.symbiolabs.carboxremote</code>) and
     <strong>CarBox Remote Pro</strong> (<code>com.symbiolabs.carboxremote.pro</code>),
@@ -43,7 +43,7 @@
   <h2>1. Data We Do NOT Collect</h2>
   <ul>
     <li>We do <strong>not</strong> collect, store, sell, or transmit any personal information, GPS location, browsing history, audio files, or usage analytics.</li>
-    <li>All remote control commands (touchpad cursor, keyboard input, split-screen, offline music playback, and startup routines) run <strong>100% locally</strong> over your Android AI Box's local Wi-Fi network (<code>http://carbox.local:8080</code>).</li>
+    <li>All remote control commands (touchpad cursor, keyboard input, split-screen, offline music playback, and startup routines) run <strong>100% locally</strong> over your Android AI Box's local Wi-Fi network (<code>carbox.local</code>, <code>port 8765</code> / <code>8080</code> with automatic fallback if busy).</li>
   </ul>
 
   <h2>2. Permissions Explained</h2>
@@ -51,14 +51,21 @@
     <li><strong>Accessibility Service (<code>BIND_ACCESSIBILITY_SERVICE</code>)</strong>: Used solely to render and move the virtual mouse cursor and perform Tap, Drag, Back, Home, Recents, and Split-Screen actions on your car display. No screen text, passwords, or personal data are ever read or transmitted off-device.</li>
     <li><strong>Notification Listener (<code>BIND_NOTIFICATION_LISTENER_SERVICE</code>)</strong>: Optional; used solely to display the currently playing song title/artist on your phone remote UI.</li>
     <li><strong>Audio Storage (<code>READ_MEDIA_AUDIO</code>)</strong>: Optional; used solely to list and play your local offline music files stored on the Android Box or SD card.</li>
-    <li><strong>Foreground Service (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>)</strong>: Keeps the local Wi-Fi HTTP server (<code>port 8080</code>) alive while driving.</li>
+    <li><strong>Foreground Service (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>)</strong>: Keeps the local Wi-Fi HTTP server (<code>port 8765</code> / <code>8080</code>) alive while driving.</li>
   </ul>
 
-  <h2>3. Contact</h2>
+  <h2>3. Road Safety Notice</h2>
+  <ul>
+    <li>The phone web remote is intended for use <strong>only when the vehicle is safely parked</strong> or <strong>by a passenger</strong> — never hold or operate a mobile phone while actively driving. Always obey all applicable road safety and traffic laws (including Vietnam Decree 168/2024/ND-CP).</li>
+  </ul>
+
+  <h2>4. Support &amp; Contact</h2>
   <div class="card">
+    <p>If you voluntarily send a support message via Facebook Messenger or Telegram, your message is used solely to respond to your inquiry.</p>
     <p>For support or questions, contact us at:</p>
     <ul>
       <li>Facebook Page: <a href="https://www.facebook.com/profile.php?id=61596766269149">https://www.facebook.com/profile.php?id=61596766269149</a></li>
+      <li>Messenger: <a href="https://m.me/61596766269149">https://m.me/61596766269149</a></li>
       <li>Telegram Support: <a href="https://t.me/CarBoxRemoteBot">https://t.me/CarBoxRemoteBot</a></li>
       <li>GitHub: <a href="https://github.com/symbiolabs-app/carbox-remote">https://github.com/symbiolabs-app/carbox-remote</a></li>
     </ul>
